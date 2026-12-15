@@ -1,0 +1,14 @@
+{
+  "name": "waitfree-queue",
+  "version": "1.0.0",
+  "description": "Kogan-Petrank wait-free MPMC queue on real shared memory, vs Michael-Scott and a mutex queue",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node test/linearizability.js 1000 4 5 && node test/stress.js 4 50000",
+    "test:full": "node test/linearizability.js 5000 4 5 && node test/linearizability.js 3000 3 6 && node test/stress.js 16 100000",
+    "bench": "node bench/bench.js",
+    "report": "node report/build.js"
+  }
+}
