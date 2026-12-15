@@ -1,0 +1,1 @@
+[{"kind":"wf","threads":2,"opsPerThread":100000,"pass":true,"maxLoops":6,"descsPerOp":2.55769},{"kind":"ms","threads":2,"opsPerThread":100000,"pass":true,"maxLoops":19,"descsPerOp":0},{"kind":"lock","threads":2,"opsPerThread":100000,"pass":true,"maxLoops":0,"descsPerOp":0}]

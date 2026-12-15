@@ -1,0 +1,16 @@
+stress: 2 threads x 100000 random ops (50% enq / 50% deq)
+  wf    PASS  100 ms  max loop iterations in one op: 6  descriptors/op: 2.56
+  ms    PASS  48 ms  max loop iterations in one op: 19
+  lock  PASS  56 ms
+stress: 4 threads x 100000 random ops (50% enq / 50% deq)
+  wf    PASS  196 ms  max loop iterations in one op: 11  descriptors/op: 2.63
+  ms    PASS  82 ms  max loop iterations in one op: 118
+  lock  PASS  122 ms
+stress: 8 threads x 100000 random ops (50% enq / 50% deq)
+  wf    PASS  420 ms  max loop iterations in one op: 20  descriptors/op: 2.72
+  ms    PASS  174 ms  max loop iterations in one op: 368
+  lock  PASS  230 ms
+stress: 16 threads x 100000 random ops (50% enq / 50% deq)
+  wf    PASS  1005 ms  max loop iterations in one op: 19  descriptors/op: 2.69
+  ms    PASS  334 ms  max loop iterations in one op: 1094
+  lock  PASS  492 ms
